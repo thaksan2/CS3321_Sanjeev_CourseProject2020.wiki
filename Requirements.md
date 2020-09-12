@@ -16,10 +16,10 @@
 2.	As a user, I want to be able to delete the task which are already completed.
 3.	As a user, I want to be able to update task, so that I can update certain task or due dates which are not completed for some reasons.  
 * **Functional requirements**
-1.	The user should be able to use this application in easy way without any complication. 
-2.	This application should view, add, delete, and update all the tasks that user puts in the todo list.
+1.	The user should be able to use this application in easy way without any complication (getF1). 
+2.	This application should view, add, delete, and update all the tasks that user puts in the todo list (getF2).
 * **Non-functional requirements**
-1.	The application should be visually appealing. 
-2.	The application should be easy to use.
-3.	To test all the requirements selenium will be used.
+1.	The application should be visually appealing (getF3). 
+2.	The application should be easy to use (getF4).
+3.	To test all the requirements selenium will be used (getF5).
 
