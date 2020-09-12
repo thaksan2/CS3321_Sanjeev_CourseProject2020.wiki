@@ -1,13 +1,13 @@
 # **Features**
 * **MVP**
-1.	Should be able to View the tasks<getView>
-2.	Should be able to Add new tasks<getAdd>
-3.	Should be able to Delete tasks<shouldDelete>
-4.	Should be able to Update tasks<shouldUpdate>
+1.	Should be able to View the tasks(getView)
+2.	Should be able to Add new tasks<getAdd)
+3.	Should be able to Delete tasks<shouldDelete)
+4.	Should be able to Update tasks<shouldUpdate)
 * **Non-MVP**
-1.	Should have Calendar<getCalendar>
-2.	Should send Notification<sendNotification>
-3.	should have Personal settings<setPersonal>
+1.	Should have Calendar(getCalendar)
+2.	Should send Notification(sendNotification)
+3.	should have Personal settings(setPersonal)
 ***
 
 # **Requirements**
