@@ -1,3 +1,7 @@
+The estimate time required to perform different tasks related to the todolist application is shown in following active bar chat 
+!https://github.com/thaksan2/CS3321_Sanjeev_CourseProject2020/blob/master/Image/2.png!
+
+
 
 The planning done to accomplice different tasks are shown below: 
 
