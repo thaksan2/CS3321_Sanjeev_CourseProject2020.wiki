@@ -8,6 +8,8 @@
 1.	Calendar
 2.	Notification
 3.	Personal settings
+***
+
 # **Requirements**
 * **User requirements** 
 1.	As a user, I want to be able to add task, so that I can add new tasks which are needed to be done.
