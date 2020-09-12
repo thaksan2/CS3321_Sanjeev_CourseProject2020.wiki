@@ -21,3 +21,4 @@
 * **Non-functional requirements**
 1.	The application should be visually appealing. 
 2.	The application should be easy to use.
+3.      To test all the requirements selenium will be used.
