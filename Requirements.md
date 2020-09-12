@@ -1,11 +1,11 @@
 
-	Features
-•	MVP 
-1.	View tasks
-2.	Add new tasks
-3.	Delete tasks
-4.	Update tasks
-•	Non-MVP
+	# **Features**
+         	**MVP **
+1. View tasks
+1. Add new tasks
+1. Delete tasks
+1. Update tasks
+•Non-MVP
 1.	Calendar
 2.	Notification
 3.	Personal settings
