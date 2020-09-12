@@ -1,5 +1,5 @@
 # **Features**
-* **MVP **
+* **MVP**
 1.	View tasks
 2.	Add new tasks
 3.	Delete tasks
