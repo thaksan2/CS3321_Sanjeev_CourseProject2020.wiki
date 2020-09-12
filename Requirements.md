@@ -5,9 +5,9 @@
 3.	Delete tasks
 4.	Update tasks
 * **Non-MVP**
-1.	Calendar
-2.	Notification
-3.	Personal settings
+1. 1.	Calendar
+1. 2.	Notification
+1. 3.	Personal settings
 # **Requirements**
 •	User requirements 
 1.	As a user, I want to be able to add task, so that I can add new tasks which are needed to be done.
