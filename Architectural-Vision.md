@@ -13,5 +13,7 @@ This project is about designing and building a standalone windowed “ToDo List 
 * Since Github is most effective and easy to use, I will be using it throughout the semester to deploy and distribute my application. 
 * I will be using jQuery UI version 3.3.1 
 
+### The requirements explicitly state that the project is not to be a web app project. Please review Project 1 Introduction Section Paragraph 2.
+
 
 
