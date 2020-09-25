@@ -1,6 +1,8 @@
 The estimate time required to perform different tasks related to the todolist application is shown in following active bar chat 
 !https://github.com/thaksan2/CS3321_Sanjeev_CourseProject2020/blob/master/Image/2.png!
 
+**Definitely not an Activity Bar chart. I would suggest googling "how to make an activity bar chart", for additional help on this**
+
 
 
 The planning done to accomplice different tasks are shown below: 
