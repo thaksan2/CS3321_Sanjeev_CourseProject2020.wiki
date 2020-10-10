@@ -1,6 +1,5 @@
 # **Features**
 * **MVP**
-!https://github.com/thaksan2/CS3321_Sanjeev_CourseProject2020/blob/master/Image/2.png!
 1.	Should be able to View the tasks (getView)
 2.	Should be able to Add new tasks (getAdd)
 3.	Should be able to Delete tasks (shouldDelete)
