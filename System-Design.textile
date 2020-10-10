@@ -1,2 +1,5 @@
 UML class diagram for ToDo list
 !https://github.com/thaksan2/CS3321_Sanjeev_CourseProject2020/blob/master/Image/4.png!
+
+Sequence diagram between User, Item, and ToDO list class
+!https://github.com/thaksan2/CS3321_Sanjeev_CourseProject2020/blob/master/Image/3.png!
