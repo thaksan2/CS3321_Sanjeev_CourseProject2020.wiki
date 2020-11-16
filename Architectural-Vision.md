@@ -6,12 +6,12 @@ This project is about designing and building a standalone windowed “ToDo List 
 
 # **Development Environment**
 
-* I will be using JavaScript version ECMAScript 2015 as my programming language.
-* I will be using Visual studio as my IDE(Integrated Development Environment).
-* I will be using selenium as my testing tool.
+* I will be using Javafx 15.0.1 and Java as my programming language.
+* I will be using NetBeans as my IDE(Integrated Development Environment).
+* I will be using TravisCI as my testing tool.
 * I will be using windows 10 operating system for development and deployment for this application.
 * Since Github is most effective and easy to use, I will be using it throughout the semester to deploy and distribute my application. 
-* I will be using jQuery UI version 3.3.1 
+
 
 ### The requirements explicitly state that the project is not to be a web app project. Please review Project 1 Introduction Section Paragraph 2. This will not be accepted for project 2 or 3.
 
